@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesquisa de Satisfação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="survey-container">
+        <h1>Como você avalia nosso atendimento?</h1>
+        <div class="emoji-container">
+            <button class="emoji-btn" data-score="1">
+                <img src="img/PÉSSIMO.png" alt="PÉSSIMO">
+                <!-- <span class="emoji">😠</span> -->
+                <span class="emoji-label">Péssimo</span>
+            </button>
+            <button class="emoji-btn" data-score="2">
+                <img src="img/RUIM.png" alt="RUIM">
+                <!-- <span class="emoji">😟</span> -->
+                <span class="emoji-label">Ruim</span>
+            </button>
+            <button class="emoji-btn" data-score="3">
+                <img src="img/NEUTRO.png" alt="NEUTRO">
+                <!-- <span class="emoji">😐</span> -->
+                <span class="emoji-label">Neutro</span>
+            </button>
+            <button class="emoji-btn" data-score="4">
+                <img src="img/BOM.png" alt="BOM">
+                <!-- <span class="emoji">🙂</span> -->
+                <span class="emoji-label">Bom</span>
+            </button>
+            <button class="emoji-btn" data-score="5">
+                <img src="img/ÓTIMO.png" alt="ÓTIMO">
+                <!-- <span class="emoji">😄</span> -->
+                <span class="emoji-label">Ótimo</span>
+            </button>
+        </div>
+    </div>
+
+    <div id="thank-you-container" class="hidden">
+        <h2>Obrigado por sua avaliação!</h2>
+        <button id="back-to-survey-btn">Avaliar Novamente</button>
+    </div>
+
+    <div id="results-container" class="hidden">
+        <h2>Resultados da Pesquisa</h2>
+        <div id="results-summary">
+            </div>
+        <button id="clear-results-btn">Limpar Dados</button>
+        <button id="back-to-survey-btn-2">Voltar para Pesquisa</button>
+    </div>
+
+    <footer>
+        <a href="#" id="view-results-link">Consultar Resultados</a>
+    </footer>
+
+    <form action="https://formsubmit.co/marcos.cesar@zatatacadista.com.br" method="POST">
+     <input type="text" name="name" required>
+     <input type="email" name="email" required>
+     <button type="submit">Send</button>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
